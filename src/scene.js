@@ -2,8 +2,8 @@ import { mountStars } from './stars.js'
 import { tagline } from './util.js'
 
 // ── the scene ───────────────────────────────────────────────────────────────
-// v2: the mothership arrives. A flying saucer drops in with a tractor beam and
-// the alien lights up in response. Same export, so Praetr swaps it cleanly.
+// This is the file you swap to demo Praetr. Drop the v2 scene.js into your
+// watch folder to add the flying saucer + beam and watch it hot-reload.
 var ALIEN =
   '<svg class="alien-svg" viewBox="0 0 200 240" xmlns="http://www.w3.org/2000/svg">' +
     '<defs>' +
@@ -27,37 +27,16 @@ var ALIEN =
     '</g>' +
   '</svg>'
 
-var SAUCER =
-  '<div class="ufo"><div class="ufo-anim">' +
-    '<div class="beam"></div>' +
-    '<svg class="saucer-svg" viewBox="0 0 260 120" xmlns="http://www.w3.org/2000/svg">' +
-      '<defs>' +
-        '<linearGradient id="discg" x1="0" y1="0" x2="0" y2="1">' +
-          '<stop offset="0%" stop-color="#a9c2b6"/><stop offset="50%" stop-color="#5c7a6c"/><stop offset="100%" stop-color="#26352e"/>' +
-        '</linearGradient>' +
-        '<radialGradient id="domeg" cx="50%" cy="85%" r="85%">' +
-          '<stop offset="0%" stop-color="#d6ffe9"/><stop offset="100%" stop-color="#4ade80"/>' +
-        '</radialGradient>' +
-      '</defs>' +
-      '<ellipse class="dome" cx="130" cy="52" rx="44" ry="30" fill="url(#domeg)" opacity="0.92"/>' +
-      '<ellipse class="disc" cx="130" cy="64" rx="122" ry="26" fill="url(#discg)" stroke="#4ade80" stroke-width="1.5"/>' +
-      '<g class="lights">' +
-        '<circle cx="56" cy="68" r="4.5"/><circle cx="93" cy="77" r="4.5"/><circle cx="130" cy="80" r="4.5"/><circle cx="167" cy="77" r="4.5"/><circle cx="204" cy="68" r="4.5"/>' +
-      '</g>' +
-    '</svg>' +
-  '</div></div>'
-
 export function mountScene (root) {
   var stars = document.createElement('div'); stars.className = 'stars'
   root.appendChild(stars)
-  mountStars(stars, 200)
+  mountStars(stars, 160)
 
   root.insertAdjacentHTML('beforeend',
     '<div class="glow"></div>' +
-    SAUCER +
     '<div class="orbit"><span class="satellite"></span></div>' +
-    '<div class="alien alien--react"><div class="alien-anim">' + ALIEN + '</div></div>' +
-    '<div class="tagline tagline--big"><span class="slash">praetr //</span> ' + tagline(2) + '</div>'
+    '<div class="alien"><div class="alien-anim">' + ALIEN + '</div></div>' +
+    '<div class="tagline"><span class="slash">praetr //</span> ' + tagline(1) + '</div>'
   )
 
   var alien = root.querySelector('.alien')
