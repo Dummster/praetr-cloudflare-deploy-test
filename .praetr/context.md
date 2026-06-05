@@ -1,6 +1,6 @@
 # Project Context — praetr
 
-*Auto-updated by Praetr · 2026-06-04 05:01*
+*Auto-updated by Praetr · 2026-06-05 00:17*
 
 ## Project
 - Name: praetr
@@ -8,7 +8,7 @@
 - Version: 0.1.0
 
 ## Summary
-- Sessions: 1
+- Sessions: 12
 - Total deploys: 0
 - Open bugs: 0
 
